@@ -1,0 +1,13 @@
+*{
+    background-image:url(https://template.canva.com/EAGMgsrvfZw/1/0/1600w-YC2GhPtpbtM.jpg);
+    text-align: center;
+}
+h1{
+    text-shadow:2px 2px 4px rgba(185, 33, 25, 0.721);
+}
+h2{ 
+    font-style:italic;
+}
+img{
+    border:2px solid rgba(38, 136, 205, 0.471) ;
+}
